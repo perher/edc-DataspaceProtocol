@@ -37,8 +37,7 @@
           "type": "string"
         },
         "serviceEndpoint": {
-          "type": "string",
-          "pattern": "https?://.*?/catalog$"
+          "type": "string"
         }
       },
       "required": [
