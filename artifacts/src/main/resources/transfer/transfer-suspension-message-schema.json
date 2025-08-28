@@ -10,9 +10,10 @@
   "$id": "https://w3id.org/dspace/2025/1/transfer/transfer-suspension-message-schema.json",
   "definitions": {
     "TransferSuspensionMessage": {
+      "type": "object",
       "allOf": [
         {
-          "$ref": "https://w3id.org/dspace/2025/1/transfer/transfer-schema.json#definitions/AbstractTransferCodeMessage"
+          "$ref": "https://w3id.org/dspace/2025/1/transfer/transfer-schema.json#/definitions/AbstractTransferCodeMessage"
         },
         {
           "properties": {
