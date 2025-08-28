@@ -7,12 +7,12 @@
   },
   "allOf": [
     {
-      "$ref": "#/definitions/ContextSchema"
+      "$ref": "#/definitions/Context"
     }
   ],
   "$id": "https://w3id.org/dspace/2025/1/common/context-schema.json",
   "definitions": {
-    "ContextSchema": {
+    "Context": {
       "type": "array",
       "items": {
         "type": "string",
