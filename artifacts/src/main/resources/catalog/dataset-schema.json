@@ -36,6 +36,10 @@
         }
       ],
       "properties": {
+        "@type": {
+          "type": "string",
+          "const": "Dataset"
+        },
         "hasPolicy": {
           "type": "array",
           "items": {
@@ -79,6 +83,10 @@
     "Distribution": {
       "type": "object",
       "properties": {
+        "@type": {
+          "type": "string",
+          "const": "Distribution"
+        },
         "hasPolicy": {
           "type": "array",
           "items": {
